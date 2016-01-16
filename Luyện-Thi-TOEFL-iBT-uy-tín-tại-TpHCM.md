@@ -16,7 +16,7 @@ Hơn 14 năm thành lập và phát triển, **Trung Tâm Ngoại Ngữ NEWSKY**
 
 **Đặc biệt:** lớp **luyện thi TOEFL iBT** dạy kèm tại nhà hoặc tại trung tâm cho 1 nhóm hoặc cá nhân tùy theo nhu cầu của từng học viên.
 
-**Liên hệ:** 090 999 0130 để được thầy/cô tư vấn miễn phí về khóa luyện thi TOEFL iBT này. Và kiểm tra đầu vào tại trung tâm.
+**Liên hệ:** 090 999 0130 để được thầy/cô tư vấn miễn phí về khóa [luyện thi TOEFL iBT](https://viproclub.wordpress.com/2016/01/15/luyen-thi-toefl-ibt-tai-tphcm/) này. Và kiểm tra đầu vào tại trung tâm.
 
 **Địa chỉ:** 292 Âu Cơ, Phường 10, Quận Tân Bình,  TpHCM (nằm trong Nhà Thiếu Nhi quận Tân Bình. Ngay ngã tư Âu Cơ – Lạc Long Quân)
 
